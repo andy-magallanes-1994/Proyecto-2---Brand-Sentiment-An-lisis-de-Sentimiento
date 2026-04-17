@@ -1,4 +1,4 @@
-# Proyecto-2---Brand-Sentiment-An-lisis-de-Sentimiento
+# Proyecto-2---Brand-Sentiment-Análisis-de-Sentimiento
 
 # 📊 Global Brand Sentiment Analysis: Google News NLP Pipeline
 
